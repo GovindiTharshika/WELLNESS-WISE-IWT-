@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dietplan</title>
+    <link rel="stylesheet" href="dietplan.css">
+    <script src="https://kit.fontawesome.com/d47caa0672.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+    <header class="header">
+        <div class="navbar">
+            <img src="./images/logo.png" class="logo">
+            <ul>
+                <li><a href="home.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li class="services"><a href="#" class="services-btn">SERVICES</a>
+                        <div class="services-content">
+                            <a href="Nutritional Therapy.html">NUTRITIONAL THERAPY</a>
+                            <a href="#">DIET PLAN</a>
+                            <a href="health-checkUp.html">HEALTH CHECK-UP</a>
+                        </div>
+                    </li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                    <li><a href="feedback.html">FEEDBACK</a></li>
+                    <img src="./images/icon.png" class="search">
+                    <a href="LOGIN.html"> <img src="./images/login.png" class="login"></a>
+       
+            </ul>
+    </div>
+</header>
+
+    <center>
+        <h2> <b>CONSULTING WITH DIETITIAN</b></h2>
+        <hr class="hr">
+
+        <p>Dietitians may assist you improve your diet, performance, and health via specializing<br> in nutritional, lifestyle, and medical management.</p>
+        <p>Dietitians can help you optimize your nutrition by using the most contemporary scientific <br> information and their experience working with an extensive variety of physical health concerns.
+</p>
+        <p>You may learn more about the medical concerns that a dietician can help you with<br> on this page. They may additionally collaborate with you to <br>help you reach desired goals while ensuring long-term wellness.
+        </p>
+    </center>
+ 
+    <br><br>
+
+
+    <div class="img3">
+        <img src="./images/pexels-pixabay-262918 (1).jpg" width="1600" height="600">
+
+    </div>
+
+    <center>
+        <h2>WEIGHT LOSS & WEIGHT MANAGEMENT</h2>
+        <hr class="hr">
+         <p> Dietitians can assist you in regulating your lifestyle and nutrition to help you reach your <br>weight loss objectives.</p>
+         <p>Changing fad diets can throw off our nutritional harmony and cause us to yo-yo dieting <br>along with weight fluctuations.</p>
+         <p>Dietitians can help you assess your nutritional condition and develop a body-specific <br>weight-management strategy based on your activity level and metabolism.</p>
+         <p>This entails putting together a customized diet plan that is diverse and balances various<br> food groups along with eating the appropriate amounts of food. Meal plans <br> aim to help weight loss by adjusting macronutrient levels to satisfy your specific needs <br>without severely restricting your diet.</p>
+         <p>With a tailored and organized weight-loss plan in place, our nutritionists will guide <br> and assist you in creating and adhering to your own meal plan while managing <br> social and professional obligations.
+        </p>
+    </center>
+    <br><br>
+
+    <main>
+        <center>
+        <div class="bmi" style="border-radius: 50px;">
+            <center><h2 style="padding-top: 20px;">BMI Calculator</h2></center>
+            
+            <div class="bmi-content">
+                <form action="post" id="bmiForm" style="padding-top: 20px;padding-left: 525px;text-align: justify;">
+                    <label for="age">Age: </label>
+                    <input type="number" id="age" name="age" min="2" required>   <i class="fa-solid fa-hospital-user fa-2xl" style="color: #5c6066;"></i><br><br><br>
+        
+                    <label for="height">Height(m): </label>
+                    <input type="number" id="height" name="height" step="0.01" required>  <i class="fa-solid fa-person-walking fa-2xl" style="color: #5c6066;"></i><br><br><br>
+        
+                    <label for="weight">Weight(kg): </label>
+                    <input type="number" id="weight" name="weight" step="0.01" required>   <i class="fa-solid fa-weight-scale fa-2xl" style="color: #5c6066;"></i><br><br><br>
+        
+                    <div>
+                        <button type="button" onclick="calculateBMI()" style="border-radius: 25px;">Calculate BMI</button>
+                        <input type="reset" style="border-radius: 25px;">
+                    </div>
+
+                </form>
+            </div>
+            
+            
+            <div id="result" style="padding-left: 525px;padding-top: 30px;text-align: justify;"></div>
+            
+            <div class="care">
+                <marquee style="color: rgb(6, 6, 102);"><h3><b><em>Take Care Of Your Body & Be Happy....</em></b></h3></marquee>
+            </div>
+
+            <script src="BMI.js"></script>
+        </div>
+        </center>
+    </main>
+
+    <br><br>
+
+    <div class="content">
+        <center>
+            <table style="width: 100%;text-align: center;position: center;margin-left: auto;margin-right: auto;">
+         
+                <tr class="C-list">
+                    <td><p ><i class="fa-solid fa-child fa-2xl" style="color: blue;"></i></p></td>
+                    <td><p ><i class="fa-solid fa-person-pregnant fa-2xl" style="color: green; padding-left: 50px;"></i></p></td>
+                    <td><p ><i class="fa-solid fa-person-cane fa-2xl" style="color: red;"></i></p></td>
+                </tr>
+                      
+    
+                <tr class="C-list">
+                    <td>
+                        <div class="teenagers">
+                            <button style="font-size: 16px;width: 180px;text-align: center;" class="teenagers-btn">TEENAGERS</button>
+                            <div class="teenagers-content">
+                                <a href="#" style="text-align: left;">
+                                    <p>
+                                        <h2>Underweight</h2>
+                                        should focus on nutrient-dense foods that provide a balance of macronutrients 
+                                        (carbohydrates, protein, and fats) as well as vitamins and minerals to support
+                                        healthy growth and development. Here's a sample meal plan: <br>
+
+                                        <h3>Breakfast:</h3>
+                                        - Whole grain toast with avocado slices and scrambled eggs<br>
+                                        - Greek yogurt with mixed berries and a drizzle of honey <br>
+                                        - Glass of milk or fortified plant-based milk<br>
+
+                                        <h3>Mid-Morning Snack:</h3>
+                                        - Banana with a tablespoon of almond butter<br>
+                                        - Handful of nuts (such as almonds, walnuts, or cashews) <br>
+                                        - Whole grain crackers with cheese slices<br>
+
+                                        <h3>Lunch:</h3>
+                                        - Grilled chicken or tofu wrap with lettuce, tomato, and hummus <br>
+                                        - Quinoa salad with mixed vegetables (such as bell peppers, cucumber, and cherry tomatoes) and a vinaigrette dressing <br>
+                                        - Apple slices with peanut butter <br>
+
+                                        <h3>Afternoon Snack:</h3>
+                                        - Carrot and celery sticks with hummus <br>
+                                        - Greek yogurt parfait with granola and sliced fruit <br>
+                                        - Hard-boiled egg with a sprinkle of salt and pepper <br>
+
+                                        <h3>Evening Snack:</h3>
+                                        - Cottage cheese with pineapple chunks <br>
+                                        - Whole grain crackers with tuna salad <br>
+                                        - Smoothie made with spinach, banana, berries, and Greek yogurt <br>
+
+                                        <h3>Dinner:</h3>
+                                        - Baked salmon or tofu with roasted sweet potatoes and steamed broccoli <br>
+                                        - Brown rice with stir-fried mixed vegetables and tofu or lean beef <br>
+                                        - Lentil soup with whole grain bread and a side salad <br>
+
+                                    </p>
+                                    <p>
+
+                                        <h2>Overweight</h2>
+                                        should focus on balanced meals that include a variety of nutrient-rich foods while also 
+                                        promoting portion control and calorie moderation. Here's a sample meal plan: <br>
+
+                                        <h3>Breakfast:</h3>
+                                        - Whole grain cereal with low-fat milk or fortified plant-based milk<br>
+                                        - Sliced fruit (such as berries, banana, or apple) <br>
+                                        - Boiled egg or egg white omelette with vegetables (such as spinach, bell peppers, and onions)<br>
+
+                                        <h3>Mid-Morning Snack:</h3>
+                                        - Greek yogurt with a sprinkle of granola and berries <br>
+                                        - Veggie sticks (carrots, celery, cucumber) with hummus <br>
+                                        - Air-popped popcorn with a sprinkle of nutritional yeast for flavor <br>
+
+
+                                        <h3>Lunch:</h3>
+                                        - Grilled chicken or turkey sandwich on whole grain bread with lettuce, tomato, and mustard <br>
+                                        - Mixed green salad with grilled shrimp or tofu, topped with a light vinaigrette dressing <br>
+                                        - Whole grain wrap with turkey or roast beef, lettuce, tomato, and avocado <br>
+                                        
+
+                                        <h3>Afternoon Snack:</h3>
+                                        - Apple slices with a tablespoon of almond butter <br>
+                                        - Cottage cheese with pineapple chunks <br>
+                                        - Whole grain crackers with cheese slices <br>
+
+
+                                        <h3>Evening Snack:</h3>
+                                        - Smoothie made with spinach, banana, berries, and low-fat yogurt or milk <br>
+                                        - Handful of nuts (such as almonds, walnuts, or cashews) <br>
+                                        - Whole grain toast with avocado slices <br>
+
+
+                                        <h3>Dinner:</h3>
+                                        - Baked salmon or grilled tofu with quinoa and steamed vegetables (such as broccoli, carrots, and cauliflower) <br>
+                                        - Turkey or black bean tacos with whole grain tortillas, lettuce, tomato, avocado, and salsa <br>
+                                        - Stir-fried tofu or chicken with mixed vegetables (such as bell peppers, snap peas, and mushrooms) served over brown rice <br>
+
+
+                                    </p>
+                                </a>
+                                
+                            </div>
+                        </div>
+                    </td>
+
+                    <td style="padding-left: 50px;">
+                        <div class="adults">
+                            <button style="font-size: 16px; position: center;width: 180px;text-align: center;" class="adults-btn">ADULTS</button>
+                            <div class="adults-content" style="width: 100%;">
+                                <a href="#" style="text-align: left;">
+                                    <p>
+                                        <h2>Underweight</h2>
+                                        should focus on nutrient-dense foods that provide a balance of macronutrients 
+                                        (carbohydrates, protein, and fats) as well as vitamins and minerals to support
+                                        healthy weight gain and overall health. Here's a sample meal plan: <br>
+
+                                        <h3>Breakfast:</h3>
+                                        - Whole grain toast with avocado slices and scrambled eggs <br>
+                                        - Greek yogurt with mixed berries and a sprinkle of granola <br>
+                                        - Glass of milk or fortified plant-based milk <br>
+
+                                        <h3>Mid-Morning Snack:</h3>
+                                        - Banana with a tablespoon of almond butter <br>
+                                        - Handful of nuts (such as almonds, walnuts, or cashews) <br>
+                                        - Whole grain crackers with cheese slices <br>
+
+
+                                        <h3>Lunch:</h3>
+                                        - Grilled chicken or tofu salad with mixed greens, vegetables 
+                                        (such as bell peppers, cucumber, and cherry tomatoes), <br>
+                                         and a vinaigrette dressing
+                                        - Quinoa salad with chickpeas, diced vegetables, and a lemon-tahini dressing <br>
+                                        - Whole grain wrap with turkey or roast beef, lettuce, tomato, and avocado <br>
+
+
+                                        <h3>Afternoon Snack:</h3>
+                                        - Greek yogurt with honey and chopped nuts <br>
+                                        - Hummus with carrot and celery sticks <br>
+                                        - Cottage cheese with pineapple chunks <br>
+
+
+                                        <h3>Evening Snack:</h3>
+                                        - Smoothie made with spinach, banana, berries, Greek yogurt, and a scoop of protein powder <br>
+                                        - Whole grain crackers with tuna salad <br>
+                                        - Apple slices with peanut butter <br>
+
+
+                                        <h3>Dinner:</h3>
+                                        - Baked salmon or tofu with roasted sweet potatoes and steamed broccoli <br>
+                                        - Whole grain pasta with marinara sauce, lean ground turkey, and sautéed vegetables <br>
+                                        - Lentil soup with whole grain bread and a side salad <br>
+
+
+                                    </p>
+                                    <p>
+
+                                        <h2>Overweight</h2>
+                                        should focus on reducing calorie intake while still providing balanced nutrition to support
+                                         overall health. The goal is to create a calorie deficit to promote gradual, sustainable weight loss.
+                                          Here's a sample meal plan: <br>
+
+                                        <h3>Breakfast:</h3>
+                                        - Scrambled eggs with spinach and tomatoes <br>
+                                        - Whole grain toast with a thin spread of avocado <br>
+                                        - Glass of water or unsweetened tea <br>
+
+
+                                        <h3>Mid-Morning Snack:</h3>
+                                        - Greek yogurt with a sprinkle of granola and berries <br>
+                                        - Carrot sticks with hummus <br>
+                                        - Hard-boiled egg <br>
+
+
+
+                                        <h3>Lunch:</h3>
+                                        - Grilled chicken salad with mixed greens, vegetables (such as cucumber, bell peppers, and carrots),
+                                         and a light vinaigrette dressing <br>
+                                        - Quinoa bowl with black beans, corn, diced tomatoes, avocado, and salsa <br>
+                                        - Turkey and vegetable stir-fry with brown rice <br>
+
+                                        
+
+                                        <h3>Afternoon Snack:</h3>
+                                        - Apple slices with a tablespoon of almond butter <br>
+                                        - Cottage cheese with pineapple chunks <br>
+                                        - Air-popped popcorn <br>
+
+
+
+                                        <h3>Evening Snack:</h3>
+                                        - Smoothie made with spinach, banana, berries, and unsweetened almond milk <br>
+                                        - Handful of nuts (such as almonds or walnuts) <br>
+                                        - Low-fat cheese with whole grain crackers <br>
+
+
+
+                                        <h3>Dinner:</h3>
+                                        - Baked salmon with steamed broccoli and quinoa <br>
+                                        - Vegetable stir-fry with tofu or lean beef and brown rice <br>
+                                        - Zucchini noodles with marinara sauce and grilled chicken breast <br>
+                                    </p>
+                                </a>
+                                
+                            </div>
+                        </div>
+                           
+                    </td>
+
+                    <td>
+                        <div class="seniors" >
+                            <button style="font-size: 16px;width: 180px;text-align: center;" class="seniors-btn">SENIOR CITIZENS</button>
+                            <div class="seniors-content">
+                                <a href="#" style="text-align: left;">
+                                    <p>
+                                        <h2>Underweight</h2>
+                                        should focus on providing nutrient-rich foods that are easy to chew, digest, and absorb. It's 
+                                        important to include foods that are high in protein, healthy fats, and carbohydrates to support
+                                        healthy weight gain and overall well-being. Here's a sample meal plan: <br>
+
+                                        <h3>Breakfast:</h3>
+                                        - Oatmeal cooked with milk or fortified plant-based milk, topped with sliced banana and a sprinkle of nuts or seeds <br>
+                                        - Scrambled eggs with spinach and tomatoes, served with whole grain toast <br>
+                                        - Greek yogurt with honey and mixed berries, and a slice of whole grain toast with avocado <br>
+
+
+                                        <h3>Mid-Morning Snack:</h3>
+                                        - Cottage cheese with pineapple or peach slices <br>
+                                        - Handful of trail mix (nuts, seeds, and dried fruit) <br>
+                                        - Whole grain crackers with cheese slices and cucumber slices <br>
+
+
+
+                                        <h3>Lunch:</h3>
+                                        - Grilled chicken or fish fillet with steamed vegetables (such as carrots, green beans, and squash) and quinoa or brown rice <br>
+                                        - Lentil soup with whole grain bread and a side salad with avocado slices <br>
+                                        - Tuna salad sandwich on whole grain bread with lettuce and tomato, served with a side of vegetable soup <br>
+
+
+
+                                        <h3>Afternoon Snack:</h3>
+                                        - Smoothie made with spinach, banana, berries, Greek yogurt, and a tablespoon of nut butter <br>
+                                        - Sliced apple with peanut butter <br>
+                                        - Hummus with carrot and celery sticks <br>
+
+
+
+                                        <h3>Evening Snack:</h3>
+                                        - Greek yogurt with a drizzle of honey and sliced almonds <br>
+                                        - Whole grain crackers with cottage cheese and tomato slices <br>
+                                        - Banana with a tablespoon of almond butter <br>
+
+
+
+                                        <h3>Dinner:</h3>
+                                        - Baked salmon or tofu with roasted sweet potatoes and steamed broccoli <br>
+                                        - Whole grain pasta with marinara sauce, lean ground turkey, and sautéed vegetables <br>
+                                        - Stir-fried tofu or chicken with mixed vegetables (such as bell peppers, snap peas, and mushrooms) served over brown rice <br>
+
+
+
+                                    </p>
+                                    <p>
+
+                                        <h2>Overweight</h2>
+                                        should focus on reducing calorie intake while still providing balanced nutrition to support overall health and 
+                                        gradual weight loss. Here's a sample meal plan: <br>
+
+                                        <h3>Breakfast:</h3>
+                                        - Whole grain cereal with low-fat milk or fortified plant-based milk, topped with fresh fruit slices <br>
+                                        - Whole wheat toast with a thin spread of peanut butter <br>
+                                        - Greek yogurt with a sprinkle of granola and berries <br>
+
+
+
+                                        <h3>Mid-Morning Snack:</h3>
+                                        - Sliced apple with a tablespoon of almond butter <br>
+                                        - Carrot sticks with hummus <br>
+                                        - Handful of nuts (such as almonds, walnuts, or cashews) <br>
+
+
+
+
+                                        <h3>Lunch:</h3>
+                                        - Sliced apple with a tablespoon of almond butter <br>
+                                        - Carrot sticks with hummus <br>
+                                        - Handful of nuts (such as almonds, walnuts, or cashews) <br>
+
+
+                                        
+
+                                        <h3>Afternoon Snack:</h3>
+                                        - Greek yogurt with honey and a sprinkle of nuts or seeds <br>
+                                        - Air-popped popcorn <br>
+                                        - Cottage cheese with pineapple chunks <br>
+
+
+
+
+                                        <h3>Evening Snack:</h3>
+                                        - Smoothie made with spinach, banana, berries, and low-fat yogurt or milk <br>
+                                        - Whole grain crackers with cheese slices <br>
+                                        - Rice cakes with hummus  <br>
+
+
+
+
+                                        <h3>Dinner:</h3>
+                                        - Baked salmon or grilled chicken breast with steamed vegetables (such as broccoli, carrots, and cauliflower) and quinoa <br>
+                                        - Turkey or black bean tacos with whole grain tortillas, lettuce, tomato, avocado, and salsa <br>
+                                        - Stir-fried tofu or lean beef with mixed vegetables (such as bell peppers, snap peas, and mushrooms) served over brown rice <br>
+
+
+                                    </p>
+                                </a>
+                                
+                            </div>
+                        </div>
+                            
+                    </td>
+
+                </tr>
+
+            </table>
+
+        </center>
+       
+        
+    </div>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    
+    <div class="footer">
+        <center>
+            <table style="width: 100%; height: 20px;">
+         
+                <tr class="F-list" style="height: 20px;">
+                    <td><p style="font-size: 15px;">LOCATION</p></td>
+                    <td><p style="font-size: 15px;">CONTACT US</p></td>
+                    <td><p style="font-size: 15px;">TERMS AND CONDITION</p></td>
+                    <td><p style="font-size: 15px;">STAY CONNECTED</p></td>
+
+                </tr>
+                      
+    
+                <tr class="F-list" style="height: 20px;">
+                    <td class="data1"><a href="https://www.google.com/maps/dir//Malabe+sliit+location+google+map/@6.9119446,79.957354,13.75z/data=!4m9!4m8!1m1!4e2!1m5!1m1!1s0x3ae256db1a6771c5:0x2c63e344ab9a7536!2m2!1d79.9729445!2d6.9146775?entry=ttu"><p><i class="fa-solid fa-location-dot" style="color: white;"></i></p></a></td>
+                    <td class="data"><p style="font-size: 12px;">0117544910</p></td>
+                    <td class="data"><a href="terms.html" style="color: white; "><p style="color: white; font-size: 12px;">Term of use</p></td>
+                    <td><a href="https://www.facebook.com/sliit.lk"><p><i class="fa-brands fa-facebook" style="color: white;"></i></p></a>
+                    </td>
+
+                </tr>
+                <tr class="F-list" style="height: 20px;">
+                    <td></td>
+                    <td class="data"><a href="studentitservices@sliit.lk" style="color: white;"><p style="color: white; font-size: 12px;">wellnesswise@gmail.com</p></a></td>
+                    <td class="data"><a href="privacy.html" style="color: white;"><p style="color: white; font-size: 12px;">Privacy Policy</p></a></td>
+                    <td><a href="https://www.instagram.com/sliit.life/"><p><i class="fa-brands fa-instagram" style="color: white;"></i></p></a></td>
+                </tr>
+
+                <tr class="F-list" style="height: 20px;">
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td><a href="https://www.linkedin.com/school/sliit/"><p><i class="fa-brands fa-linkedin" style="color: white;"></i></p></a></td>
+                </tr>
+
+            </table>
+            
+            <a href="feedback.html"><p><input type="button" value="FEEDBACK" class="s-btn"></p></a>
+                    
+            <hr>
+        <P>@2024 ALL RIGHTS RESERVED</P>
+        </center>
+       
+        
+    </div>
+
+    
+
+
+
+    
+</body>
+</html>

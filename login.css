@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Farro:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Reggae+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Zilla+Slab:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+body{
+    background-color: rgb(21, 47, 48);
+    background-image:url('./images/backimagesignin.jpg');
+    margin:0;
+	padding:0;
+	overflow-x: hidden;
+	font-family: Roboto;
+	overflow-y: scroll;
+    
+}
+
+.navbar{
+	max-width: 1240px;
+	margin: auto;
+	padding: 0 0 0 45%;
+	display: flex;
+	align-items: center;
+	justify-content:space-between ;
+}
+
+.logoM{
+	
+    width:55px;
+	position:pointer;
+    padding-left:3%;
+	padding-right: 20px;
+	padding-top: 8px;
+    position: absolute;
+    top: 0;
+    left: 0;
+	
+}
+
+
+.navbar ul li{
+	list-style: none;
+	display: inline-block;
+    margin-right:30px;
+	margin-top:10px;
+	margin-bottom:10px;
+    
+} 
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #fff;
+	font-size: 13px; 
+    
+}
+
+li a, .services-btn {
+    display: inline-block;
+    color: white;
+    padding: 20px 10px;
+    text-align: center;
+    text-decoration: none;
+}
+li a:hover, .services:hover .services-btn {
+    background-color: transparent;
+}
+li.services {
+    display: inline-block;
+}
+.services-content {
+    display: none;
+    position: absolute;
+    background-color: black;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+.services-content a {
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+.services-content a:hover {
+    background-color: gray;
+}
+.services:hover .services-content {
+    display: block;
+}
+
+
+.search{
+    position:pointer;
+    width: 20px;
+    height: 20px;
+    padding: 0 0 0 40px;
+  
+}
+
+
+.login{
+  position:pointer;
+  width: 20px;
+  height: 20px;
+  padding: 0 0 0 20px;
+}
+
+.logo{
+    display: flex;
+    align-items: center; 
+}
+.top-logo{
+    width: 27px;
+    position: relative;
+    padding-left: 100px;
+    padding-top: 50px;
+}
+.bigbox{
+    position: relative;
+    max-width: 1100px;
+    height: 620px;
+    background-color: rgb(245, 235, 195);
+    border-radius: 50px;
+    left: 6%;
+    top: 50px;
+    box-shadow:15px 12px 15px #151111;
+
+}
+h2{
+
+    font-size: 40px;
+    top: -10px;
+   
+
+}
+.insideform .email{
+    position: relative;
+    top: 60px;
+    padding-left:100px;
+}
+.insideform .email-box{
+    position: relative;
+    top: 95px;
+    left: -50px;
+    background: none;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #bbb;
+    width: 30% ;
+}
+.insideform .password{
+    position: relative;
+    top: 110px;
+    padding-left:100px;
+}
+.insideform .pasword-box{
+    position: relative;
+    top: 145px;
+    left: -73px;
+    background: none;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #bbb;
+    width: 30% ;
+    
+}
+.insideform .pasword-box .active{
+    border-bottom-color:#151111 ;
+    top: 9%;   
+}
+.insideform .forgot-password{
+    position: relative;
+    top: 84px;
+    left: 300px;
+    text-decoration: none;
+    color: #606060;
+}
+.insideform .signIn-button{
+    position: relative;
+    width: 20%;
+    top: 180px;
+    left:15px;
+    height: 43px;
+    background-color: rgb(169, 162, 133);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 2rem;
+    font-size: 1rem;
+}
+.insideform .signIn-button:hover{
+    background-color: #7f368f;
+}
+.insideform .rememberMe-box{
+    position: relative;
+    left: 90px;
+    top: 208px;
+}
+.insideform .remember-me{
+    position: relative;
+    left: 100px;
+    top: 210px;
+}
+.insideform .not-member{
+    position: relative;
+    left: 150px;
+    top: 250px;
+}
+.insideform .signUp{
+    position: relative;
+    left: 150px;
+    top: 250px;
+    text-decoration: none;
+    color: #606060;
+}
+.insideform .side-image{
+    position: relative;
+    height: 620px;
+    left: 52%;
+    top: -328.5px;
+    border-radius: 0px 50px 50px 0px;
+}
+
+.footer {
+    position: relative;
+    top: 200px;
+	padding-top: 2px;
+	padding-bottom: 1px;
+	background-color: #333;
+	color: #fff;
+	padding-left: 100px;
+	padding-right: 100px;
+}
+.F-list td p {
+	
+	text-align: center;
+}
+table a {
+	text-decoration: none;
+}
+.s-btn {
+	font-size: 18px;
+    color: black;
+    background-color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-color: black;
+    border-style: line;
+    cursor: pointer;
+	border-radius: 10px;
+	position: center;
+	width: 400px;
+    height: 40px;
+}

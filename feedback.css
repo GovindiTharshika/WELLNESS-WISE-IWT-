@@ -1,0 +1,312 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Farro:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Reggae+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Zilla+Slab:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+body{
+    background-color: rgb(21, 47, 48);
+    background-image:url('./images/backimagesignin.jpg');
+    margin:0;
+	padding:0;
+	overflow-x: hidden;
+	font-family: Roboto;
+	overflow-y: scroll;
+    
+}
+
+.navbar{
+	max-width: 1240px;
+	margin: auto;
+	padding: 0 0 0 45%;
+	display: flex;
+	align-items: center;
+	justify-content:space-between ;
+}
+
+.logoM{
+
+    width:55px;
+	position:pointer;
+    padding-left:3%;
+	padding-right: 20px;
+	padding-top: 8px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+
+.navbar ul li{
+	list-style: none;
+	display: inline-block;
+    margin-right:30px;
+	margin-top:10px;
+	margin-bottom:10px;
+     
+    
+} 
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #fff;
+	font-size: 13px; 
+    
+}
+
+li a, .services-btn {
+    display: inline-block;
+    color: white;
+    padding: 20px  10px;
+    text-align: center;
+    text-decoration: none;
+}
+li a:hover, .services:hover .services-btn {
+    background-color: transparent;
+}
+li.services {
+    display: inline-block;
+}
+.services-content {
+    display: none;
+    position: absolute;
+    background-color: black;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+.services-content a {
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+.services-content a:hover {
+    background-color: gray;
+}
+.services:hover .services-content {
+    display: block;
+}
+
+
+.search{
+    position:pointer;
+    width: 20px;
+    height: 20px;
+    padding: 0 0 0 40px;
+  
+}
+
+
+.login{
+  position:pointer;
+  width: 20px;
+  height: 20px;
+  padding: 0 0 0 20px;
+}
+
+.logo{
+    display: flex;
+    align-items: center; 
+    
+
+}
+.top-logo{
+    width: 27px;
+    position: relative;
+    padding-left: 100px;
+    padding-top: 50px;
+}
+.bigbox{
+    position: relative;
+    max-width: 1100px;
+    height: 690px;
+    background-color: rgb(245, 235, 195);
+    border-radius: 50px;
+    left: 6%;
+    top: 50px;
+    box-shadow:15px 12px 15px #151111;
+
+}
+h2{
+
+    font-size: 40px;
+    top: -10px;
+   
+
+}
+.insideform{
+    position: relative;
+    top: 5px;
+}
+.insideform .feedback{
+    position: relative;
+    top: 0px;
+    padding-left:100px;
+    font-size: 22px;
+}
+.insideform .email-box1{
+    position: relative;
+    top: 10px;
+    left: 120px;
+    background: none;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #bbb;
+    
+}
+.insideform .comment{
+    position: relative;
+    top: 12px;
+    left: 140px;
+    
+    font-size: 20px;
+}
+.insideform .email-box2{
+    position: relative;
+    top: -14px;
+    left:280px;
+    background: none;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #bbb;
+    
+}
+.insideform .Suggestions{
+    position: relative;
+    top: -12px;
+    left: 300px;
+    
+    font-size: 20px;
+}
+.insideform .email-box3{
+    position: relative;
+    top: -38px;
+    left: 450px;
+    background: none;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #bbb;
+
+}
+.insideform .Questions{
+    position: relative;
+    top: -36px;
+    left: 470px;
+    
+    font-size: 20px;
+    
+}
+.insideform .feedback-your{
+    position: relative;
+    top: 0px;
+    padding-left:100px;
+    font-size: 22px;
+}
+.insideform .textarea-box{
+    position: relative;
+    bottom: 20%;
+    top: 20px;
+    left: 100px;
+    height: 100px;
+    padding: 15px;
+    background-color: rgb(169, 162, 133);
+    color: #fff;
+    border-radius: 30px;
+    border-style:none;
+    font-size: 14px;
+    width: 500px ;
+    
+}
+.insideform .email{
+    position: relative;
+    top: 50px;
+    padding-left:100px;
+    font-size: 20px;
+}
+.insideform .email-box{
+    position: relative;
+    top: 95px;
+    left: -50px;
+    background: none;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #bbb;
+    width: 30% ;
+}
+
+.insideform .Full-Name{
+    position: relative;
+    top: 30px;
+    padding-left:500px;
+    font-size: 20px;
+}
+.insideform .fulName-box{
+    position: relative;
+    top: 75px;
+    left: -100px;
+    background: none;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #bbb;
+    width: 30% ;
+}
+.insideform .submit-button{
+    position: relative;
+    width: 20%;
+    top: 100px;
+    left:400px;
+    height: 43px;
+    background-color: rgb(169, 162, 133);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 2rem;
+    font-size: 1rem;
+}
+.insideform .submit-button:hover{
+    background-color: #7f368f;
+}
+
+.insideform .side-image{
+    position: relative;
+    height: 500px;
+    left: 66.3%;
+    top: -575.5px;
+    border-radius: 00px 86px 00px 00px;
+    filter:drop-shadow(-1px 0px 5px #111)
+    
+}
+
+.footer {
+    position: relative;
+    top: 200px;
+	padding-top: 2px;
+	padding-bottom: 1px;
+	background-color: #333;
+	color: #fff;
+	padding-left: 100px;
+	padding-right: 100px;
+}
+.F-list td p {
+	
+	text-align: center;
+}
+table a {
+	text-decoration: none;
+}
+.s-btn {
+	font-size: 18px;
+    color: black;
+    background-color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-color: black;
+    border-style: line;
+    cursor: pointer;
+	border-radius: 10px;
+	position: center;
+	width: 400px;
+    height: 40px;
+}
